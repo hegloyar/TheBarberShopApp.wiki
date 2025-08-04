@@ -1,0 +1,5 @@
+- JDK 17+
+- NetBeans 20+
+- SQLite
+- Maven
+- OS: Windows, macOS o Linux
