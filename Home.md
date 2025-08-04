@@ -1,4 +1,4 @@
-# Welcome to the TheBarberShopApp wiki!
+# Bienvenidos a TheBarberShopApp wiki!
 
 TheBarberShopApp es una aplicación de escritorio desarrollada en Java que permite a una barbería gestionar eficientemente el registro de clientes, el agendado de citas y la autenticación de usuarios.  
  
