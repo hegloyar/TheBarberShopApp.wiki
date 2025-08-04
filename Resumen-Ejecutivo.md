@@ -1,4 +1,4 @@
-# Resumen Ejecutivo
+# 1.-Resumen Ejecutivo
 
 TheBarberShopApp es una aplicación de escritorio desarrollada en Java con arquitectura en capas que permite gestionar de forma integral la operación de una barbería, enfocándose en dos procesos clave: el manejo de clientes y la administración de citas. Esta solución nace de la necesidad detectada en pequeñas y medianas barberías de contar con una herramienta tecnológica accesible, eficiente y fácil de usar que les permita mejorar la organización de sus servicios y la experiencia de sus clientes.
 
