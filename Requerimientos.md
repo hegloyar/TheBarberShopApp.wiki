@@ -1,4 +1,3 @@
-# Requerimientos
 
 ## Software
 - **Java Development Kit (JDK)**: versión 17 o superior.
