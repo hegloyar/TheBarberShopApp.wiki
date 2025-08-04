@@ -1,8 +1,8 @@
 ## 3 -Ambiente de desarrollo
-3.1 -Clona el repositorio: git clone https://github.com/hegloyar/TheBarberShopApp.git  
-3.2 -Abre el proyecto con NetBeans o cualquier otro IDE compatible con Maven.  
-3.3 -Asegúrate de tener JDK 17+ configurado.  
-3.4 -Verifica que el archivo `pom.xml` descargue correctamente las dependencias.  
+- Clona el repositorio: git clone https://github.com/hegloyar/TheBarberShopApp.git  
+- Abre el proyecto con NetBeans o cualquier otro IDE compatible con Maven.  
+- Asegúrate de tener JDK 17+ configurado.  
+- Verifica que el archivo `pom.xml` descargue correctamente las dependencias.  
 
 ## 2. Ejecutar pruebas manuales
 - Ejecuta la clase `BarberShopApp.java`.
