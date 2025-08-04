@@ -6,8 +6,8 @@ TheBarberShopApp es una aplicación de escritorio desarrollada en Java que permi
 
 - [1. Resumen Ejecutivo](Resumen-Ejecutivo)
   - [1.1 Problema identificado](Resumen-Ejecutivo#Problema-identificado)
-  - [1.2 Solución propuesta](Solución-propuesta)
-  - [1.3 Arquitectura](Arquitectura)
+  - [1.2 Solución propuesta](Resumen-Ejecutivo#Solución-propuesta)
+  - [1.3 Arquitectura](Resumen-Ejecutivo#Arquitectura)
 - [2. Requerimientos](Requerimientos)
 - [3. Instalación](Instalación)
 - [4. Configuración](configuración)
